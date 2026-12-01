@@ -19,10 +19,6 @@ public enum ShapeStatus
     Incorrect
 }
 
-/// <summary>
-/// A grabbable puzzle piece. Reports grabs and releases, and performs the snap, return and reset
-/// motions requested by <see cref="PuzzleManager"/>. It never decides whether a placement is correct.
-/// </summary>
 public class PuzzleShape : MonoBehaviour
 {
     [SerializeField] private ShapeType shapeType;

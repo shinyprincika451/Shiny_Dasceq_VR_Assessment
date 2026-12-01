@@ -2,10 +2,6 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-/// <summary>
-/// Single owner of the puzzle state. Decides placements, counts placed shapes and raises the events
-/// that the dashboard, completion panel and door listen to.
-/// </summary>
 public class PuzzleManager : MonoBehaviour
 {
     [Header("Puzzle")]

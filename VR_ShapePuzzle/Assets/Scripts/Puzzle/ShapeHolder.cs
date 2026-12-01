@@ -1,9 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/// <summary>
-/// Detects shapes inside its trigger, shows the outline feedback and remembers which shape occupies it.
-/// </summary>
 public class ShapeHolder : MonoBehaviour
 {
     [Header("Shape Settings")]
